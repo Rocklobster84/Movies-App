@@ -8,5 +8,4 @@ namespace Movies.Contracts.Responses
     {
         public IEnumerable<MoviesResponse> Items { get; init; } = Enumerable.Empty<MoviesResponse>();
     }
-    }
 }
