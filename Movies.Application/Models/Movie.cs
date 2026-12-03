@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Movies.Application.Models
 {
-    internal class Movie
+    public class Movie
     {
         public required Guid Id { get; init; }
         public required string Title { get; set; }
